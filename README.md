@@ -2,7 +2,7 @@
 
 **Know what changed in your REAPER sessions.** Compare two project files visually, without opening your DAW.
 
-[Download the offline demo](demo.html) | [Contributing](CONTRIBUTING.md) | [Roadmap](ROADMAP.md)
+[Try the live demo](https://forsakenhug.github.io/readelta/) | [Download the offline demo](https://github.com/forsakenhug/readelta/releases/latest) | [Contributing](CONTRIBUTING.md) | [Roadmap](ROADMAP.md)
 
 ![Actual browser screenshot with synthetic session data](docs/preview.png)
 
