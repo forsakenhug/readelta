@@ -1,0 +1,15 @@
+{
+  "name": "readelta-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first visual REAPER project comparison",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "python -m http.server 8080 --directory docs --bind 127.0.0.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

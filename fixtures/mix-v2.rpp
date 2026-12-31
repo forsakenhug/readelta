@@ -1,0 +1,109 @@
+<REAPER_PROJECT 0.1 "7.0/demo" 0
+  TEMPO 124 4 4
+  <TRACK {00000000-0000-4000-8000-000000000001}
+    NAME "Drums"
+    VOLPAN 0.9 0 -1 -1 1
+    MUTESOLO 0 0 0
+    MAINSEND 1 0
+    <FXCHAIN
+      BYPASS 0 0 0
+      <VST "ReaEQ" "demo.vst3"
+      >
+    >
+    <ITEM
+      POSITION 0
+      LENGTH 18
+      NAME "Drum loop"
+      IGUID {00000000-0000-4000-8000-000000000011}
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      MUTE 0
+      <SOURCE WAVE
+        FILE "Media/Drum loop.wav"
+      >
+    >
+    <ITEM
+      POSITION 20
+      LENGTH 12
+      NAME "Fill"
+      IGUID {00000000-0000-4000-8000-000000000012}
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      MUTE 0
+      <SOURCE WAVE
+        FILE "Media/Fill.wav"
+      >
+    >
+  >
+  <TRACK {00000000-0000-4000-8000-000000000002}
+    NAME "Bass"
+    VOLPAN 0.7 0 -1 -1 1
+    MUTESOLO 0 0 0
+    MAINSEND 1 0
+    <ITEM
+      POSITION 1
+      LENGTH 32
+      NAME "Bass take"
+      IGUID {00000000-0000-4000-8000-000000000021}
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      MUTE 0
+      <SOURCE WAVE
+        FILE "Media/Bass take.wav"
+      >
+    >
+  >
+  <TRACK {00000000-0000-4000-8000-000000000003}
+    NAME "Lead guitar – final"
+    VOLPAN 0.8 0.15 -1 -1 1
+    MUTESOLO 0 0 0
+    MAINSEND 1 0
+    <FXCHAIN
+      BYPASS 0 0 0
+      <VST "ReaEQ" "demo.vst3"
+      >
+    >
+    <ITEM
+      POSITION 6
+      LENGTH 12
+      NAME "Intro"
+      IGUID {00000000-0000-4000-8000-000000000031}
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      MUTE 0
+      <SOURCE WAVE
+        FILE "Media/Intro.wav"
+      >
+    >
+    <ITEM
+      POSITION 24
+      LENGTH 8
+      NAME "Outro"
+      IGUID {00000000-0000-4000-8000-000000000032}
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      MUTE 0
+      <SOURCE WAVE
+        FILE "Media/Outro.wav"
+      >
+    >
+  >
+  <TRACK {00000000-0000-4000-8000-000000000005}
+    NAME "Room ambience"
+    VOLPAN 0.4 0 -1 -1 1
+    MUTESOLO 0 0 0
+    MAINSEND 1 0
+    <ITEM
+      POSITION 2
+      LENGTH 28
+      NAME "Room take"
+      IGUID {00000000-0000-4000-8000-000000000051}
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      MUTE 0
+      <SOURCE WAVE
+        FILE "Media/Room take.wav"
+      >
+    >
+  >
+>
